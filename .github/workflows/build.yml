@@ -3,7 +3,7 @@ name: SchoolPlanner iOS build
 on:
   workflow_dispatch:
   push:
-    branches: [main, master]
+    branches: [main, master, schoolplanner-v11-150-features]
   pull_request:
     branches: [main, master]
 
@@ -89,6 +89,7 @@ jobs:
           PY
           python3 Tools/validate_exam_catalog.py
           python3 Tools/validate_3d_chess.py
+          python3 Tools/validate_feature_center.py
 
           for file in App/*.swift Shared/*.swift Widget/*.swift; do
             swiftc -frontend -parse "$file"
