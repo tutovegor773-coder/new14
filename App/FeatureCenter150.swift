@@ -115,7 +115,7 @@ struct FeatureCenter150View: View {
                 ScrollView(.horizontal, showsIndicators: false) {
                     HStack(spacing: 8) {
                         groupChip("Все")
-                        ForEach(SP150Catalog.groups.map(\.0), id: \.self) { groupChip($0) }
+                        ForEach(SP150Catalog.groups.map { $0.0 }, id: \.self) { groupChip($0) }
                     }
                 }
                 LazyVStack(spacing: 10) {
