@@ -155,7 +155,7 @@ struct FeatureCenter150View: View {
         Button { selectedGroup = name } label: {
             Text(name).font(.caption.weight(.semibold)).padding(.horizontal, 12).padding(.vertical, 8)
                 .background(selectedGroup == name ? Color.accentColor : Color.secondary.opacity(0.12), in: Capsule())
-                .foregroundStyle(selectedGroup == name ? .white : .primary)
+                .foregroundStyle(selectedGroup == name ? Color.white : Color.primary)
         }
     }
 
